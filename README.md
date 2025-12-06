@@ -132,9 +132,10 @@ graph LR
 
 ## 👥 Team Members
 
-  - **[Your Name]** - Cloud Architecture & ESP32
-  - **[Member Name]** - STM32 Logic & Hardware Integration
-  - **[Member Name]** - Documentation & Testing
+  - **Nantaporn Phuaphanbun** - System Architect & Integration Lead
+  - **Chayut Archamongkol** - Cloud Architecture & NETPIE 2020
+  - **Chanatda Konchom** - STM32 Logic & Hardware Integration
+  - **Khanapong Kamchoom** - ESP32 & Documentation & Testing
 
 -----
 
